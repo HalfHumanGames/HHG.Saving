@@ -1,2 +1,20 @@
-# Save System
-Save system for Unity
+# HHG - Saving
+Save system for Unity.
+
+## Install
+In the Package Manager, click **+ > Install package from git URL** and enter:
+
+```
+https://github.com/HalfHumanGames/HHG.Saving.git
+```
+
+Install these first, the same way (Unity can't resolve git dependencies of git packages):
+- `https://github.com/HalfHumanGames/HHG.Common.git`
+
+## Assemblies
+| Assembly | Loaded when |
+| --- | --- |
+| `HHG.Saving.Runtime` | Always |
+
+## Samples
+No samples.
