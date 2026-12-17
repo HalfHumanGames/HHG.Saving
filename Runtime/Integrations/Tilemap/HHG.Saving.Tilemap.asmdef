@@ -1,0 +1,26 @@
+{
+    "name": "HHG.Saving.Tilemap",
+    "rootNamespace": "HHG.Saving.Runtime",
+    "references": [
+        "GUID:508493ed76723f040b76a0e5f0c7e112",
+        "GUID:8413476b1284ef74fa7300662f10cca9",
+        "GUID:27dc93bf233a4c318243c7edbb672b86"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "HHG_TILEMAP"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.modules.tilemap",
+            "expression": "1.0.0",
+            "define": "HHG_TILEMAP"
+        }
+    ],
+    "noEngineReferences": false
+}

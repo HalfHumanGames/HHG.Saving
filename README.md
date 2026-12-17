@@ -15,6 +15,7 @@ Install these first, the same way (Unity can't resolve git dependencies of git p
 | Assembly | Loaded when |
 | --- | --- |
 | `HHG.Saving.Runtime` | Always |
+| `HHG.Saving.Tilemap` | the Tilemap module is enabled |
 
 ## Samples
 No samples.
